@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shreya 🌹</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  text-align:center;
+  color:#333;
+}
+h1{color:#c2185b;padding-top:30px;}
+p{color:#444;}
+
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  border-radius:22px;
+  padding:20px;
+  box-shadow:0 12px 25px rgba(0,0,0,0.18);
+  cursor:pointer;
+  transition:0.3s;
+}
+.card:hover{transform:scale(1.05);}
+.card img{width:90px;}
+.card h2{color:#c2185b;}
+
+.page{
+  display:none;
+  min-height:100vh;
+  padding:40px 20px;
+  color:white;
+}
+
+.box{
+  background:rgba(255,255,255,0.2);
+  padding:30px;
+  border-radius:25px;
+  max-width:360px;
+  margin:auto;
+}
+
+button{
+  padding:12px 25px;
+  border:none;
+  border-radius:25px;
+  margin-top:20px;
+  font-size:1rem;
+  cursor:pointer;
+}
+.back{background:white;color:#c2185b;}
+.yes{background:white;color:#ff4d6d;font-weight:bold;}
+.no{background:transparent;color:white;border:1px solid white;}
+</style>
+
+<script>
+function openPage(id){
+  document.getElementById("home").style.display="none";
+  document.querySelectorAll(".page").forEach(p=>p.style.display="none");
+  document.getElementById(id).style.display="block";
+}
+function goHome(){
+  document.querySelectorAll(".page").forEach(p=>p.style.display="none");
+  document.getElementById("home").style.display="block";
+}
+</script>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="home">
+  <h1>🌹 Happy Rose Day Shreya 🌹</h1>
+  <p>Tap a rose to feel my heart ❤️</p>
+
+  <div class="container">
+    <div class="card" onclick="openPage('red')">
+      <img src="https://cdn-icons-png.flaticon.com/512/415/415733.png">
+      <h2>Red Rose ❤️</h2>
+    </div>
+
+    <div class="card" onclick="openPage('pink')">
+      <img src="https://cdn-icons-png.flaticon.com/512/415/415734.png">
+      <h2>Pink Rose 💕</h2>
+    </div>
+
+    <div class="card" onclick="openPage('yellow')">
+      <img src="https://cdn-icons-png.flaticon.com/512/415/415735.png">
+      <h2>Yellow Rose 💛</h2>
+    </div>
+
+    <div class="card" onclick="openPage('white')">
+      <img src="https://cdn-icons-png.flaticon.com/512/415/415736.png">
+      <h2>White Rose 🤍</h2>
+    </div>
+  </div>
+
+  <p style="cursor:pointer;" onclick="openPage('love')">
+    💌 A question from my heart
+  </p>
+</div>
+
+<!-- RED -->
+<div id="red" class="page" style="background:linear-gradient(135deg,#ff4d6d,#ff758f);">
+  <div class="box">
+    <h2>❤️ Red Rose ❤️</h2>
+    <p>
+      Shreya,<br><br>
+      This red rose is my heart,<br>
+      beating only for you 💖
+    </p>
+    <button class="back" onclick="goHome()">⬅ Back</button>
+  </div>
+</div>
+
+<!-- PINK -->
+<div id="pink" class="page" style="background:linear-gradient(135deg,#ffb3c6,#ffc8dd);">
+  <div class="box">
+    <h2>💕 Pink Rose 💕</h2>
+    <p>
+      Shreya,<br><br>
+      Your smile makes my world<br>
+      soft and beautiful 🌸
+    </p>
+    <button class="back" onclick="goHome()">⬅ Back</button>
+  </div>
+</div>
+
+<!-- YELLOW -->
+<div id="yellow" class="page" style="background:linear-gradient(135deg,#ffd60a,#ffea00);color:#333;">
+  <div class="box" style="background:white;">
+    <h2>💛 Yellow Rose 💛</h2>
+    <p>
+      Shreya,<br><br>
+      You bring happiness and sunshine<br>
+      into my life ☀️
+    </p>
+    <button class="back" onclick="goHome()">⬅ Back</button>
+  </div>
+</div>
+
+<!-- WHITE -->
+<div id="white" class="page" style="background:linear-gradient(135deg,#f8f9fa,#e9ecef);color:#333;">
+  <div class="box" style="background:white;">
+    <h2>🤍 White Rose 🤍</h2>
+    <p>
+      Shreya,<br><br>
+      My feelings for you are pure,<br>
+      honest and forever 🤍
+    </p>
+    <button class="back" onclick="goHome()">⬅ Back</button>
+  </div>
+</div>
+
+<!-- LOVE -->
+<div id="love" class="page" style="background:linear-gradient(135deg,#ff758c,#ff7eb3);">
+  <div class="box">
+    <h2>💖 Shreya 💖</h2>
+    <p>
+      From roses to feelings 🌹<br><br>
+      <strong>Will you be mine?</strong>
+    </p>
+    <button class="yes" onclick="alert('You made me the happiest ❤️')">YES 💍</button><br>
+    <button class="no" onclick="alert('I will still wait 💕')">Maybe 🙂</button><br><br>
+    <button class="back" onclick="goHome()">⬅ Back</button>
+  </div>
+</div>
+
+</body>
+</html>
